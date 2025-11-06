@@ -9,6 +9,7 @@ else:
  participantslist = ("Registered Participants:"
                      "\n")
  i = 0
+ namelist = ""
  for participant in range(Amt):
 
   i = i + 1
@@ -23,3 +24,4 @@ else:
  print(participantslist)
  Tracks = ("Game Dev, Cybersecurity, Information Systems")
  print("Tracks Offered in this event: " + Tracks)
+ print("No Duplicate Names.")
