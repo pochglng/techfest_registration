@@ -6,3 +6,5 @@ participants = int(input("\nHow many participants will register? "))
 if participants < 0:
  print("\nInvalid Number of Participants.")
 else:
+ dict = {}
+ for participant in range(participants):
