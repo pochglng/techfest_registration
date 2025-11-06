@@ -1,10 +1,24 @@
 print("\nWelcome to SMIT TechFest!"
       "\nEvent organized by Pocholo Galang of APPDAET BTCS1"
       "\n")
-participants = int(input("\nHow many participants will register? "))
+Amt = int(input("\nHow many participants will register? "))
 
-if participants < 0:
+if Amt < 0:
  print("\nInvalid Number of Participants.")
 else:
- dict = {}
- for participant in range(participants):
+ participantslist = ("Registered Participants:"
+                     "\n")
+ i = 0
+ for participant in range(Amt):
+
+  i = i + 1
+
+  participants = dict(name = input("Enter participant name: "),track = input("Enter chosen track: "))
+
+  participantslist += f'{i}. '
+  participantslist += participants["name"]
+  participantslist += ", "
+  participantslist += participants["track"]
+  participantslist += "\n"
+
+print(participantslist)
