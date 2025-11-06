@@ -20,5 +20,6 @@ else:
   participantslist += ", "
   participantslist += participants["track"]
   participantslist += "\n"
-
-print(participantslist)
+ print(participantslist)
+ Tracks = ("Game Dev, Cybersecurity, Information Systems")
+ print("Tracks Offered in this event: " + Tracks)
